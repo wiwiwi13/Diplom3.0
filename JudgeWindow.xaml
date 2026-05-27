@@ -1,0 +1,203 @@
+﻿<Window x:Class="Diplom3._0.JudgeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Интеллектуальное АРМ Судьи" 
+        Height="943" Width="1626" 
+        MinHeight="700" MinWidth="1100"
+        WindowStartupLocation="CenterScreen" 
+        WindowState="Maximized"
+        Background="#F4F6F9">
+
+    <Window.Resources>
+        <SolidColorBrush x:Key="BorderColor" Color="#CBD5E1"/>
+        <SolidColorBrush x:Key="BgLight" Color="#F8FAFC"/>
+
+        <Style TargetType="Button">
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="6" SnapsToDevicePixels="True">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" Margin="{TemplateBinding Padding}"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Padding" Value="6,4"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+
+        <Style TargetType="GroupBox">
+            <Setter Property="Margin" Value="4"/>
+            <Setter Property="Padding" Value="6"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="#E2E8F0"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="GroupBox">
+                        <Grid SnapsToDevicePixels="True">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="*"/>
+                            </Grid.RowDefinitions>
+                            <Border Grid.Row="0" Background="#F8FAFC" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1,1,1,0" CornerRadius="6,6,0,0" Padding="10,8">
+                                <ContentPresenter ContentSource="Header" RecognizesAccessKey="True" TextBlock.FontSize="13" TextBlock.Foreground="#1E293B"/>
+                            </Border>
+                            <Border Grid.Row="1" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1" CornerRadius="0,0,6,6">
+                                <ContentPresenter Margin="{TemplateBinding Padding}"/>
+                            </Border>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#1E293B" Padding="12" Margin="4,0,4,10" CornerRadius="6">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="КОНТЕКСТНЫЙ ПОИСК:" VerticalAlignment="Center" Foreground="#DEFF9A" FontWeight="Bold" Margin="5,0,15,0" FontSize="12"/>
+
+                <TextBox x:Name="TxtAISearch" Grid.Column="1" Height="32" VerticalContentAlignment="Center" Padding="12,0" 
+                         Background="#2D3748" Foreground="White" BorderBrush="#4A5568" BorderThickness="1" FontSize="13"
+                         GotFocus="TxtAISearch_GotFocus" LostFocus="TxtAISearch_LostFocus"
+                         Text="Введите фабулу дела или ключевые обстоятельства для фильтрации ИИ..."/>
+
+                <Button x:Name="BtnAISearch" Grid.Column="2" Content="АНАЛИЗИРОВАТЬ И НАЙТИ" Click="BtnAISearch_Click" Width="200" Margin="12,0,5,0" Background="#3182CE" Foreground="White" FontSize="12" Height="32"/>
+
+                <Button x:Name="BtnExit" Grid.Column="3" Content=" ВЫЙТИ" Click="BtnExit_Click" Width="100" Margin="5,0,5,0" Background="#EF4444" Foreground="White" FontSize="12" Height="32"/>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="320"/>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="1.8*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Grid.Column="0" Header="📁 Реестр поступивших материалов" FontWeight="Bold">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <DataGrid x:Name="GridDocuments" Grid.Row="0" AutoGenerateColumns="False" IsReadOnly="True" 
+                              SelectionChanged="GridDocuments_SelectionChanged" Margin="2" Background="White" 
+                              RowHeight="36" GridLinesVisibility="Horizontal" BorderThickness="1" BorderBrush="#E2E8F0">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="№ Дела" Binding="{Binding CaseNumber}" Width="90" FontWeight="Bold"/>
+                            <DataGridTextColumn Header="Краткая фабула" Binding="{Binding Title}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+
+                    <Button Grid.Row="1" Content=" Обновить список из БД" Click="BtnRefresh_Click" Height="38" Margin="2,8,2,2" Background="#4A5568" Foreground="White"/>
+                </Grid>
+            </GroupBox>
+
+            <GroupBox Grid.Column="1" Header="Карточка электронного дела и формирование акта" FontWeight="Bold">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="2">
+                    <StackPanel>
+                        <Border Background="{StaticResource BgLight}" BorderBrush="#E2E8F0" BorderThickness="1" Padding="12" CornerRadius="6" Margin="2,2,2,8">
+                            <StackPanel>
+                                <TextBlock Text="ДЕТАЛЬНАЯ ИНФОРМАЦИЯ ПО МАТЕРИАЛУ" Foreground="#475569" FontSize="11" FontWeight="Bold" Margin="0,0,0,10"/>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="120"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="Номер производства:" VerticalAlignment="Center" Foreground="#64748B" FontSize="12"/>
+                                    <TextBox x:Name="TxtViewCaseNumber" Grid.Column="1" Margin="8,0,12,0" FontWeight="Bold" IsReadOnly="True" Background="#E2E8F0" Height="28"/>
+
+                                    <TextBlock Grid.Column="2" Text="Дата:" VerticalAlignment="Center" Foreground="#64748B" FontSize="12"/>
+                                    <TextBox x:Name="TxtViewDate" Grid.Column="3" Margin="8,0,0,0" IsReadOnly="True" Background="#E2E8F0" HorizontalContentAlignment="Center" Height="28"/>
+                                </Grid>
+
+                                <TextBlock Text="Полный текст поступившей фабулы:" Margin="0,10,0,6" Foreground="#64748B" FontSize="12"/>
+                                <TextBox x:Name="TxtViewFullFabula" Height="70" TextWrapping="Wrap" Background="White" BorderBrush="{StaticResource BorderColor}" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" Padding="6"/>
+                            </StackPanel>
+                        </Border>
+
+                        <Border Background="#EFF6FF" BorderBrush="#BFDBFE" BorderThickness="1" Padding="12" CornerRadius="6" Margin="2,0,2,8">
+                            <StackPanel>
+                                <TextBlock Text=" РЕЗУЛЬТАТ ЛИНГВИСТИЧЕСКОГО АНАЛИЗА (КОНТЕКСТ РФ)" Foreground="#1D4ED8" FontSize="11" FontWeight="Bold" Margin="0,0,0,6"/>
+                                <TextBlock x:Name="TxtViewAITokens" Text="Выделенные токены: [выберите дело]" Margin="0,0,0,8" FontStyle="Italic" Foreground="#1E40AF" FontSize="12"/>
+                                <TextBlock Text="Подобрано материальное и процессуальное право (Квалификация):" FontWeight="Bold" Margin="0,4,0,4" FontSize="12" Foreground="#1E293B"/>
+                                <TextBox x:Name="TxtViewAILaw" IsReadOnly="True" Height="85" Background="#F8FAFC" BorderBrush="#BFDBFE" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Padding="6" TextChanged="TxtViewAILaw_TextChanged"/>
+                            </StackPanel>
+                        </Border>
+
+                        <Grid Margin="2,4,2,8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="240"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="ПРОЕКТ СУДЕБНОГО ПОСТАНОВЛЕНИЯ / РЕШЕНИЯ:" FontWeight="Bold" VerticalAlignment="Center" FontSize="12" Foreground="#1E293B"/>
+                            <ComboBox x:Name="CbCaseCategory" Grid.Column="1" Height="30" VerticalContentAlignment="Center" FontSize="12" Padding="6,0" SelectionChanged="CbCaseCategory_SelectionChanged">
+                                <ComboBoxItem Content="Выберите категорию/шаблон..." IsSelected="True" IsEnabled="False"/>
+                                <ComboBoxItem Content="Уголовное: Первая инстанция"/>
+                                <ComboBoxItem Content="Гражданское: Первая инстанция"/>
+                                <ComboBoxItem Content="Административное: Первая инстанция"/>
+                                <ComboBoxItem Content="КоАП: Первая инстанция"/>
+                                <ComboBoxItem Content="Производство по материалам"/>
+                            </ComboBox>
+                        </Grid>
+
+                        <TextBox x:Name="TxtViewResolution" Height="300" MinHeight="200" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" FontFamily="Times New Roman" FontSize="14" Padding="12" Margin="2,0,2,0"/>
+
+                        <Grid Margin="2,12,2,4">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="2.5*"/>
+                                <ColumnDefinition Width="1*"/>
+                            </Grid.ColumnDefinitions>
+                            <Button Content=" УТВЕРДИТЬ И ВЫНЕСТИ ПОСТАНОВЛЕНИЕ" Click="BtnApprove_Click" Height="42" Background="#10B981" Foreground="White" FontSize="13" Margin="0,0,8,0"/>
+                            <Button Content="УДАЛИТЬ ДЕЛО" Click="BtnDelete_Click" Grid.Column="1" Height="42" Background="#EF4444" Foreground="White" FontSize="12"/>
+                        </Grid>
+                    </StackPanel>
+                </ScrollViewer>
+            </GroupBox>
+
+            <GroupBox Grid.Column="2" Header="Консультан плюс и создания нового дела" FontWeight="Bold" BorderBrush="#F59E0B">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Button x:Name="BtnCreateNewCase" Grid.Row="0"
+                            Content="Открыть новое судебное производство" 
+                            Height="40" Margin="2,2,2,10" 
+                            Background="#D35400" Foreground="White" 
+                            FontSize="12" Click="BtnCreateNewCase_Click"/>
+
+                    <Border Grid.Row="1" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="4">
+                        <WebBrowser x:Name="WebBrowserCplus" Loaded="WebBrowserCplus_Loaded"/>
+                    </Border>
+                </Grid>
+            </GroupBox>
+        </Grid>
+    </Grid>
+</Window>

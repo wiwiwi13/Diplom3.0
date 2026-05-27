@@ -1,0 +1,212 @@
+﻿<Window x:Class="Diplom3._0.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Diplom3._0"
+        mc:Ignorable="d"
+        Title="Контроль и Аудит" 
+        Height="780" Width="1200" 
+        WindowStartupLocation="CenterScreen"
+        Background="#F4F6F9">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#1E3A8A" Padding="15,10">
+            <Grid>
+                <TextBlock Text=" ПАНЕЛЬ МОНИТОРИНГА И АУДИТА АДМИНИСТРАТОРА" 
+                           Foreground="White" FontSize="14" FontWeight="Bold" VerticalAlignment="Center"/>
+
+                <Button x:Name="BtnLogout" 
+                        Content=" Выйти из системы" 
+                        HorizontalAlignment="Right" 
+                        Width="160" Height="30" 
+                        Click="BtnLogout_Click"
+                        Background="#EF4444" 
+                        Foreground="White" 
+                        FontWeight="Bold" 
+                        BorderThickness="0">
+                    <Button.Resources>
+                        <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="4"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+            </Grid>
+        </Border>
+
+        <TabControl Grid.Row="1" TabStripPlacement="Top" Background="White" BorderBrush="#D1D5DB" Margin="0">
+
+            <TabItem Header="⚖️ Глобальное управление делами" Padding="12,6">
+                <Grid Margin="15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1.1*"/>
+                        <ColumnDefinition Width="0.9*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Grid.Column="0" Margin="0,0,15,0">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid Grid.Row="0" Margin="0,0,0,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <TextBox x:Name="TxtAdminSearch" 
+                                     Grid.Column="0"
+                                     Height="32" 
+                                     VerticalContentAlignment="Center"
+                                     Text="Введите text для глобального ИИ-анализа по всей базе... " 
+                                     Foreground="Gray"
+                                     GotFocus="TxtAdminSearch_GotFocus" 
+                                     LostFocus="TxtAdminSearch_LostFocus"
+                                     BorderBrush="#D1D5DB" Padding="8,0"/>
+
+                            <Button x:Name="BtnAdminSearch" 
+                                    Grid.Column="1"
+                                    Content="🔍 " 
+                                    Width="120" Height="32"
+                                    Margin="8,0,0,0" 
+                                    Click="BtnAdminSearch_Click"
+                                    Background="#1E3A8A" 
+                                    Foreground="White" 
+                                    FontWeight="Bold"/>
+
+                            <Button x:Name="BtnRefreshCases" 
+                                    Grid.Column="2"
+                                    Content="🔄 Обновить" 
+                                    Width="100" Height="32"
+                                    Margin="8,0,0,0" 
+                                    Click="BtnRefreshCases_Click"
+                                    Background="#6B7280" 
+                                    Foreground="White"/>
+                        </Grid>
+
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,12">
+                            <Button x:Name="BtnAdminCreateNew" 
+                                    Content=" Создать дело" 
+                                    Width="160" Height="35" 
+                                    Click="BtnAdminCreateNew_Click" 
+                                    Background="#3B82F6" Foreground="White" FontWeight="SemiBold" Margin="0,0,8,0"/>
+
+                            <Button x:Name="BtnAdminDelete" 
+                                    Content="🗑️ Удалить дело" 
+                                    Width="140" Height="35" 
+                                    Click="BtnAdminDelete_Click" 
+                                    Background="#EF4444" Foreground="White" FontWeight="SemiBold" Margin="0,0,8,0"/>
+
+                            <Button x:Name="BtnAdminExportWord" 
+                                    Content="📥 Скачать решение (Word)" 
+                                    Width="210" Height="35" 
+                                    Click="BtnAdminExportWord_Click" 
+                                    Background="#10B981" Foreground="White" FontWeight="Bold"/>
+                        </StackPanel>
+
+                        <DataGrid x:Name="GridAdminCases" 
+                                  Grid.Row="2" 
+                                  AutoGenerateColumns="False" 
+                                  IsReadOnly="True" 
+                                  SelectionChanged="GridAdminCases_SelectionChanged"
+                                  BorderBrush="#D1D5DB" 
+                                  Background="White" 
+                                  RowBackground="#FFFFFF" 
+                                  AlternatingRowBackground="#F9FAFB">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="№ Производства" Binding="{Binding CaseNumber}" Width="140" FontWeight="Bold"/>
+                                <DataGridTextColumn Header="Фабула дела (кратко)" Binding="{Binding Title}" Width="*"/>
+                                <DataGridTextColumn Header="Статус решения" Binding="{Binding FinalResolution}" Width="140"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Grid>
+
+                    <Border Grid.Column="1" Background="#F9FAFB" BorderBrush="#E5E7EB" BorderThickness="1" CornerRadius="6" Padding="15">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="*"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <TextBlock Grid.Row="0" Text="Управление материалами дела" FontSize="16" FontWeight="Bold" Foreground="#1F2937" Margin="0,0,0,10"/>
+
+                            <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="0,0,0,10">
+                                <StackPanel>
+                                    <TextBlock Text="Номер судебного дела:" Margin="0,5,0,2" Foreground="#4B5563" FontSize="12"/>
+                                    <TextBox x:Name="TxtAdminCaseNum" Height="30" VerticalContentAlignment="Center" FontWeight="Bold" BorderBrush="#D1D5DB" Padding="5,0"/>
+
+                                    <TextBlock Text="Обстоятельства (Фабула):" Margin="0,10,0,2" Foreground="#4B5563" FontSize="12"/>
+                                    <TextBox x:Name="TxtAdminFabula" Height="90" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" BorderBrush="#D1D5DB" Padding="5"/>
+
+                                    <TextBlock Text="Извлеченные ИИ токены:" Margin="0,10,0,2" Foreground="#4B5563" FontWeight="SemiBold" FontSize="12"/>
+                                    <TextBox x:Name="TxtAdminTokens" Height="40" Background="#F3F4F6" IsReadOnly="True" TextWrapping="Wrap" BorderBrush="#D1D5DB" Foreground="#374151" Padding="5"/>
+
+                                    <TextBlock Text="Резолютивная часть (Решение):" Margin="0,10,0,2" Foreground="#4B5563" FontSize="12"/>
+                                    <TextBox x:Name="TxtAdminResolution" Height="180" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" BorderBrush="#D1D5DB" Padding="5"/>
+                                </StackPanel>
+                            </ScrollViewer>
+
+                            <Button x:Name="BtnAdminSave" 
+                                    Grid.Row="2"
+                                    Content="💾 Сохранить изменения в БД" 
+                                    Height="40" 
+                                    Click="BtnAdminSave_Click" 
+                                    Background="#4F46E5" Foreground="White" 
+                                    FontWeight="Bold" FontSize="13"/>
+                        </Grid>
+                    </Border>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="🛡️ Журнал безопасности и логи действий" Padding="12,6">
+                <Grid Margin="15">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Border Grid.Row="0" Background="#F3F4F6" CornerRadius="6" Padding="10" Margin="0,0,0,10">
+                        <Grid>
+                            <TextBlock Text="📋 Мониторинг активности пользователей в реальном времени" FontSize="14" FontWeight="Bold" Foreground="#1E3A8A" VerticalAlignment="Center" HorizontalAlignment="Left"/>
+                            <Button x:Name="BtnRefreshLogs" 
+                                    Content="🔄 Обновить логи аудита" 
+                                    HorizontalAlignment="Right" 
+                                    Width="180" Height="30" 
+                                    Click="BtnRefreshLogs_Click"
+                                    Background="#374151" 
+                                    Foreground="White" 
+                                    FontWeight="Bold"/>
+                        </Grid>
+                    </Border>
+
+                    <DataGrid x:Name="GridSystemLogs" 
+                              Grid.Row="1" 
+                              AutoGenerateColumns="False" 
+                              IsReadOnly="True" 
+                              BorderBrush="#D1D5DB"
+                              Background="White"
+                              RowBackground="#FFFFFF"
+                              AlternatingRowBackground="#F9FAFB">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Дата и время" Binding="{Binding ActionTime, StringFormat=\{0:dd.MM.yyyy HH:mm:ss\}}" Width="140"/>
+                            <DataGridTextColumn Header="Инициатор (Пользователь)" Binding="{Binding UserName}" Width="170" FontWeight="SemiBold"/>
+                            <DataGridTextColumn Header="Действие" Binding="{Binding Action}" Width="140" Foreground="#B91C1C"/>
+                            <DataGridTextColumn Header="№ Дела / Объект" Binding="{Binding TargetTable}" Width="130" Foreground="#0369A1"/>
+                            <DataGridTextColumn Header="Подробное описание изменений" Binding="{Binding Details}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+
+        </TabControl>
+    </Grid>
+</Window>

@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|c:\\users\\rzura\\onedrive\\desktop\\diplom3.0\\model1.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:model1.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|c:\\users\\rzura\\onedrive\\desktop\\diplom3.0\\model1.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:model1.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|c:\\users\\rzura\\onedrive\\desktop\\diplom3.0\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|c:\\users\\rzura\\onedrive\\desktop\\diplom3.0\\model1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:model1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|c:\\users\\rzura\\onedrive\\desktop\\diplom3.0\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|c:\\users\\rzura\\onedrive\\desktop\\diplom3.0\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\judgewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:judgewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\judgewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:judgewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\courtcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:courtcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\contextai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:contextai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\assistantwindow.xaml.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:assistantwindow.xaml.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\assistantwindow.xaml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:assistantwindow.xaml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|c:\\users\\rzura\\onedrive\\desktop\\diplom3.0\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{76FAF4D9-912D-4A83-B1CA-53B21AD46C5B}|Diplom3.0.csproj|solutionrelative:adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.Context.tt",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.Context.tt",
+              "RelativeDocumentMoniker": "Model1.Context.tt",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.Context.tt",
+              "RelativeToolTip": "Model1.Context.tt",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-26T23:48:05.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Model1.edmx.diagram",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.edmx.diagram",
+              "RelativeDocumentMoniker": "Model1.edmx.diagram",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.edmx.diagram",
+              "RelativeToolTip": "Model1.edmx.diagram",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-26T23:48:07.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Model1.tt",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.tt",
+              "RelativeDocumentMoniker": "Model1.tt",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.tt",
+              "RelativeToolTip": "Model1.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-26T23:48:08.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.edmx",
+              "RelativeDocumentMoniker": "Model1.edmx",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-05-19T19:36:20.557Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.Designer.cs",
+              "RelativeDocumentMoniker": "Model1.Designer.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\Model1.Designer.cs",
+              "RelativeToolTip": "Model1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T23:48:05.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\packages.config",
+              "RelativeDocumentMoniker": "packages.config",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\packages.config",
+              "RelativeToolTip": "packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-26T23:47:59.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T18:53:56.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAADwv2oAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:53:55.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\SessionManager.cs",
+              "RelativeDocumentMoniker": "SessionManager.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\SessionManager.cs",
+              "RelativeToolTip": "SessionManager.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAADwv1oAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:11:01.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JudgeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\JudgeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "JudgeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\JudgeWindow.xaml.cs",
+              "RelativeToolTip": "JudgeWindow.xaml.cs",
+              "ViewState": "AgIAAHMBAAAAAAAAAAA8wJgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:37:08.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JudgeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\JudgeWindow.xaml",
+              "RelativeDocumentMoniker": "JudgeWindow.xaml",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\JudgeWindow.xaml",
+              "RelativeToolTip": "JudgeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-24T21:36:33.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CourtCase.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\CourtCase.cs",
+              "RelativeDocumentMoniker": "CourtCase.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\CourtCase.cs",
+              "RelativeToolTip": "CourtCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T19:03:53.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContextAI.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\ContextAI.cs",
+              "RelativeDocumentMoniker": "ContextAI.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\ContextAI.cs",
+              "RelativeToolTip": "ContextAI.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAADwvxABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:16:15.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AssistantWindow.xaml.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\AssistantWindow.xaml.xaml.cs",
+              "RelativeDocumentMoniker": "AssistantWindow.xaml.xaml.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\AssistantWindow.xaml.xaml.cs",
+              "RelativeToolTip": "AssistantWindow.xaml.xaml.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAADwv5oAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:33:05.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AssistantWindow.xaml.xaml",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\AssistantWindow.xaml.xaml",
+              "RelativeDocumentMoniker": "AssistantWindow.xaml.xaml",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\AssistantWindow.xaml.xaml",
+              "RelativeToolTip": "AssistantWindow.xaml.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T20:03:58.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:45:52.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T19:46:10.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-26T23:43:46.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\AdminWindow.xaml.cs*",
+              "RelativeToolTip": "AdminWindow.xaml.cs*",
+              "ViewState": "AgIAADwBAAAAAAAAAAAgwFwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:49:22.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\rzura\\OneDrive\\Desktop\\Diplom3.0\\AdminWindow.xaml",
+              "RelativeToolTip": "AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T20:03:14.415Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

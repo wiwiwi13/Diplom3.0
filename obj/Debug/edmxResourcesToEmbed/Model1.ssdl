@@ -1,0 +1,342 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище user146_dbModel" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Diplom_AuditLogs">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserID" Type="int" />
+    <Property Name="Action" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="TargetTable" Type="nvarchar" MaxLength="50" />
+    <Property Name="TargetID" Type="int" />
+    <Property Name="ActionTime" Type="datetime" />
+    <Property Name="IPAddress" Type="nvarchar" MaxLength="50" />
+    <Property Name="Details" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="Diplom_CaseCategories">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CategoryName" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="CodeType" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="Diplom_Cases">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CaseNumber" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Title" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" />
+    <Property Name="CategoryID" Type="int" />
+    <Property Name="StatusID" Type="int" />
+    <Property Name="JudgeID" Type="int" />
+    <Property Name="CreatedAt" Type="datetime" />
+    <Property Name="UpdatedAt" Type="datetime" />
+    <Property Name="ClosedAt" Type="datetime" />
+  </EntityType>
+  <EntityType Name="Diplom_CaseStatuses">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="StatusName" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Diplom_Documents">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CaseID" Type="int" />
+    <Property Name="FileName" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="Extension" Type="nvarchar" MaxLength="10" />
+    <Property Name="FileData" Type="varbinary(max)" Nullable="false" />
+    <Property Name="UploadedByID" Type="int" />
+    <Property Name="UploadDate" Type="datetime" />
+    <Property Name="IsArchived" Type="bit" />
+  </EntityType>
+  <EntityType Name="Diplom_DocumentTemplates">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TemplateName" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="FileData" Type="varbinary(max)" Nullable="false" />
+    <Property Name="CategoryType" Type="nvarchar" MaxLength="100" />
+  </EntityType>
+  <EntityType Name="Diplom_LegalActs">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ArticleNumber" Type="nvarchar" MaxLength="20" />
+    <Property Name="Title" Type="nvarchar(max)" />
+    <Property Name="Content" Type="nvarchar(max)" />
+    <Property Name="LawCode" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="Diplom_LegalBase">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="LawSource" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="ArticleNumber" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="250" Nullable="false" />
+    <Property Name="FullText" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Keywords" Type="nvarchar(max)" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Diplom_OCR_Results">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="DocumentID" Type="int" />
+    <Property Name="FullText" Type="nvarchar(max)" />
+    <Property Name="ConfidenceScore" Type="float" />
+    <Property Name="ProcessedAt" Type="datetime" />
+  </EntityType>
+  <EntityType Name="Diplom_Participants">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CaseID" Type="int" />
+    <Property Name="FullName" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="ParticipantRole" Type="nvarchar" MaxLength="50" />
+    <Property Name="ContactInfo" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="Diplom_Roles">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RoleName" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Diplom_SearchVectors">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ParentID" Type="int" />
+    <Property Name="SourceTable" Type="nvarchar" MaxLength="50" />
+    <Property Name="VectorData" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="Diplom_SystemSettings">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SettingKey" Type="nvarchar" MaxLength="100" />
+    <Property Name="SettingValue" Type="nvarchar(max)" />
+    <Property Name="Description" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="Diplom_Users">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="FullName" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="Login" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="PasswordHash" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="RoleID" Type="int" />
+    <Property Name="IsActive" Type="bit" />
+    <Property Name="CreatedAt" Type="datetime" />
+  </EntityType>
+  <EntityType Name="Diplom_UserSessions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="uniqueidentifier" Nullable="false" />
+    <Property Name="UserID" Type="int" />
+    <Property Name="LoginTime" Type="datetime" />
+    <Property Name="LastActivity" Type="datetime" />
+    <Property Name="IPAddress" Type="nvarchar" MaxLength="50" />
+    <Property Name="UserAgent" Type="nvarchar(max)" />
+  </EntityType>
+  <Association Name="FK__Diplom_Au__UserI__45FE52CB">
+    <End Role="Diplom_Users" Type="Self.Diplom_Users" Multiplicity="0..1" />
+    <End Role="Diplom_AuditLogs" Type="Self.Diplom_AuditLogs" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_Users">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_AuditLogs">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_Ca__Categ__2D32A501">
+    <End Role="Diplom_CaseCategories" Type="Self.Diplom_CaseCategories" Multiplicity="0..1" />
+    <End Role="Diplom_Cases" Type="Self.Diplom_Cases" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_CaseCategories">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_Cases">
+        <PropertyRef Name="CategoryID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_Ca__Judge__2F1AED73">
+    <End Role="Diplom_Users" Type="Self.Diplom_Users" Multiplicity="0..1" />
+    <End Role="Diplom_Cases" Type="Self.Diplom_Cases" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_Users">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_Cases">
+        <PropertyRef Name="JudgeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_Ca__Statu__2E26C93A">
+    <End Role="Diplom_CaseStatuses" Type="Self.Diplom_CaseStatuses" Multiplicity="0..1" />
+    <End Role="Diplom_Cases" Type="Self.Diplom_Cases" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_CaseStatuses">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_Cases">
+        <PropertyRef Name="StatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_Do__CaseI__38A457AD">
+    <End Role="Diplom_Cases" Type="Self.Diplom_Cases" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Diplom_Documents" Type="Self.Diplom_Documents" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_Cases">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_Documents">
+        <PropertyRef Name="CaseID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_Do__Uploa__39987BE6">
+    <End Role="Diplom_Users" Type="Self.Diplom_Users" Multiplicity="0..1" />
+    <End Role="Diplom_Documents" Type="Self.Diplom_Documents" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_Users">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_Documents">
+        <PropertyRef Name="UploadedByID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_OC__Docum__40457975">
+    <End Role="Diplom_Documents" Type="Self.Diplom_Documents" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Diplom_OCR_Results" Type="Self.Diplom_OCR_Results" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_Documents">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_OCR_Results">
+        <PropertyRef Name="DocumentID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_Pa__CaseI__33DFA290">
+    <End Role="Diplom_Cases" Type="Self.Diplom_Cases" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Diplom_Participants" Type="Self.Diplom_Participants" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_Cases">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_Participants">
+        <PropertyRef Name="CaseID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_Us__RoleI__1CFC3D38">
+    <End Role="Diplom_Roles" Type="Self.Diplom_Roles" Multiplicity="0..1" />
+    <End Role="Diplom_Users" Type="Self.Diplom_Users" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_Roles">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_Users">
+        <PropertyRef Name="RoleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Diplom_Us__UserI__22B5168E">
+    <End Role="Diplom_Users" Type="Self.Diplom_Users" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Diplom_UserSessions" Type="Self.Diplom_UserSessions" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Diplom_Users">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Diplom_UserSessions">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Хранилище user146_dbModelContainer">
+    <EntitySet Name="Diplom_AuditLogs" EntityType="Self.Diplom_AuditLogs" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_CaseCategories" EntityType="Self.Diplom_CaseCategories" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_Cases" EntityType="Self.Diplom_Cases" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_CaseStatuses" EntityType="Self.Diplom_CaseStatuses" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_Documents" EntityType="Self.Diplom_Documents" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_DocumentTemplates" EntityType="Self.Diplom_DocumentTemplates" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_LegalActs" EntityType="Self.Diplom_LegalActs" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_LegalBase" EntityType="Self.Diplom_LegalBase" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_OCR_Results" EntityType="Self.Diplom_OCR_Results" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_Participants" EntityType="Self.Diplom_Participants" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_Roles" EntityType="Self.Diplom_Roles" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_SearchVectors" EntityType="Self.Diplom_SearchVectors" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_SystemSettings" EntityType="Self.Diplom_SystemSettings" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_Users" EntityType="Self.Diplom_Users" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Diplom_UserSessions" EntityType="Self.Diplom_UserSessions" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__Diplom_Au__UserI__45FE52CB" Association="Self.FK__Diplom_Au__UserI__45FE52CB">
+      <End Role="Diplom_Users" EntitySet="Diplom_Users" />
+      <End Role="Diplom_AuditLogs" EntitySet="Diplom_AuditLogs" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_Ca__Categ__2D32A501" Association="Self.FK__Diplom_Ca__Categ__2D32A501">
+      <End Role="Diplom_CaseCategories" EntitySet="Diplom_CaseCategories" />
+      <End Role="Diplom_Cases" EntitySet="Diplom_Cases" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_Ca__Judge__2F1AED73" Association="Self.FK__Diplom_Ca__Judge__2F1AED73">
+      <End Role="Diplom_Users" EntitySet="Diplom_Users" />
+      <End Role="Diplom_Cases" EntitySet="Diplom_Cases" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_Ca__Statu__2E26C93A" Association="Self.FK__Diplom_Ca__Statu__2E26C93A">
+      <End Role="Diplom_CaseStatuses" EntitySet="Diplom_CaseStatuses" />
+      <End Role="Diplom_Cases" EntitySet="Diplom_Cases" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_Do__CaseI__38A457AD" Association="Self.FK__Diplom_Do__CaseI__38A457AD">
+      <End Role="Diplom_Cases" EntitySet="Diplom_Cases" />
+      <End Role="Diplom_Documents" EntitySet="Diplom_Documents" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_Do__Uploa__39987BE6" Association="Self.FK__Diplom_Do__Uploa__39987BE6">
+      <End Role="Diplom_Users" EntitySet="Diplom_Users" />
+      <End Role="Diplom_Documents" EntitySet="Diplom_Documents" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_OC__Docum__40457975" Association="Self.FK__Diplom_OC__Docum__40457975">
+      <End Role="Diplom_Documents" EntitySet="Diplom_Documents" />
+      <End Role="Diplom_OCR_Results" EntitySet="Diplom_OCR_Results" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_Pa__CaseI__33DFA290" Association="Self.FK__Diplom_Pa__CaseI__33DFA290">
+      <End Role="Diplom_Cases" EntitySet="Diplom_Cases" />
+      <End Role="Diplom_Participants" EntitySet="Diplom_Participants" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_Us__RoleI__1CFC3D38" Association="Self.FK__Diplom_Us__RoleI__1CFC3D38">
+      <End Role="Diplom_Roles" EntitySet="Diplom_Roles" />
+      <End Role="Diplom_Users" EntitySet="Diplom_Users" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Diplom_Us__UserI__22B5168E" Association="Self.FK__Diplom_Us__UserI__22B5168E">
+      <End Role="Diplom_Users" EntitySet="Diplom_Users" />
+      <End Role="Diplom_UserSessions" EntitySet="Diplom_UserSessions" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

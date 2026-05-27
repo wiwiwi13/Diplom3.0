@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ced4e85be18246c086edb25551202bb3" Name="Diagram1" ZoomLevel="45">
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_AuditLogs" Width="2.125" PointX="5.25" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_CaseCategories" Width="2" PointX="5.5" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_Cases" Width="1.875" PointX="8.25" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_CaseStatuses" Width="2" PointX="6.25" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_Documents" Width="1.875" PointX="10.5" PointY="6.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_DocumentTemplates" Width="2.75" PointX="0.5" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_LegalActs" Width="2.375" PointX="3.5" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_OCR_Results" Width="2.875" PointX="12.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_Participants" Width="3" PointX="10.5" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_Roles" Width="2.25" PointX="0.5" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_SearchVectors" Width="2.875" PointX="8.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_SystemSettings" Width="3.625" PointX="12.5" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_Users" Width="2" PointX="3" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_UserSessions" Width="3" PointX="5.25" PointY="13" IsExpanded="true" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Au__UserI__45FE52CB" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Ca__Categ__2D32A501" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Ca__Judge__2F1AED73" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Ca__Statu__2E26C93A" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Do__CaseI__38A457AD" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Pa__CaseI__33DFA290" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Do__Uploa__39987BE6" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_OC__Docum__40457975" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Us__RoleI__1CFC3D38" ManuallyRouted="false" />
+        <AssociationConnector Association="user146_dbModel.FK__Diplom_Us__UserI__22B5168E" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="user146_dbModel.Diplom_LegalBase" Width="1.5" PointX="0.75" PointY="10.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

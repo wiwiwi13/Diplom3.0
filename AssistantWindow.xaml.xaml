@@ -1,0 +1,109 @@
+﻿<Window x:Class="Diplom3._0.AssistantWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Diplom3._0"
+        mc:Ignorable="d"
+        Title=" Мониторинг и отчетность" 
+        Height="760" Width="1250"
+        WindowStartupLocation="CenterScreen"
+        Background="#F4F6F9">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#1E293B" Padding="15" Margin="0,0,0,12" CornerRadius="8">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Column="0" Text="⚖️ Сводный мониторинг судебных производств ведомства" VerticalAlignment="Center" Foreground="White" FontWeight="Bold" FontSize="14"/>
+
+                <Button x:Name="BtnResetFilter" Grid.Column="1" Content="🔄 Обновить реестр" Click="BtnResetFilter_Click" Width="180" Height="32" Background="#4A5568" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"/>
+
+                <Button x:Name="BtnLogout" Grid.Column="2" Content="🚪 Выйти на вход" Click="BtnLogout_Click" Width="150" Height="32" Background="#EF4444" Foreground="White" FontWeight="Bold"/>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.1*"/>
+                <ColumnDefinition Width="0.9*"/>
+            </Grid.ColumnDefinitions>
+
+            <Grid Grid.Column="0" Margin="0,0,15,0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <GroupBox Grid.Row="0" Header="📊 Сводный реестр судебных дел" FontWeight="Bold" Background="White" BorderBrush="#CBD5E1" Padding="5">
+                    <DataGrid x:Name="GridAssistantCases" 
+                              AutoGenerateColumns="False" 
+                              IsReadOnly="True" 
+                              Background="White" 
+                              RowHeight="35" 
+                              GridLinesVisibility="Horizontal" 
+                              FontSize="13"
+                              SelectionChanged="GridAssistantCases_SelectionChanged">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="№ Производства" Binding="{Binding CaseNumber}" Width="130" FontWeight="Bold"/>
+                            <DataGridTextColumn Header="Обстоятельства дела / Фабула" Binding="{Binding Title}" Width="*"/>
+                            <DataGridTextColumn Header="Дата внесения" Binding="{Binding DateReceived}" Width="120"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </GroupBox>
+
+                <Border Grid.Row="1" Background="#E2E8F0" Padding="12" Margin="0,12,0,0" CornerRadius="6" BorderBrush="#CBD5E1" BorderThickness="1">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Column="0" VerticalAlignment="Center" Margin="0,0,10,0">
+                            <TextBlock Text="Выгрузка документов в формат Microsoft Word (.docx)" FontWeight="Bold" Foreground="#1E293B" FontSize="12"/>
+                            <TextBlock Text="*Выберите строку с делом и нажмите кнопку справа для экспорта материалов." Foreground="#64748B" FontSize="11" Margin="0,2,0,0" TextWrapping="Wrap"/>
+                        </StackPanel>
+
+                        <Button Grid.Column="1" x:Name="BtnExportToWord" Content="📝 СКАЧАТЬ В WORD (.DOCX)" Click="BtnExportToWord_Click" Width="220" Height="40" Background="#0284C7" Foreground="White" FontWeight="Bold" FontSize="12"/>
+                    </Grid>
+                </Border>
+            </Grid>
+
+            <Border Grid.Column="1" Background="#F9FAFB" BorderBrush="#E5E7EB" BorderThickness="1" CornerRadius="6" Padding="15">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Text="⚖️ Карточка контроля материалов дела" FontSize="16" FontWeight="Bold" Foreground="#1F2937" Margin="0,0,0,10"/>
+
+                    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                        <StackPanel>
+                            <TextBlock Text="Номер судебного дела:" Margin="0,5,0,2" Foreground="#4B5563" FontSize="12" FontWeight="SemiBold"/>
+                            <TextBox x:Name="TxtAssistantCaseNum" IsReadOnly="True" Height="30" VerticalContentAlignment="Center" FontWeight="Bold" BorderBrush="#D1D5DB" Padding="5,0" Background="#F3F4F6"/>
+
+                            <TextBlock Text="Обстоятельства (Фабула дела):" Margin="0,10,0,2" Foreground="#4B5563" FontSize="12" FontWeight="SemiBold"/>
+                            <TextBox x:Name="TxtAssistantFabula" IsReadOnly="True" Height="100" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" BorderBrush="#D1D5DB" Padding="5" Background="#F3F4F6"/>
+
+                            <TextBlock Text="Извлеченные ключевые слова:" Margin="0,10,0,2" Foreground="#4B5563" FontSize="12" FontWeight="SemiBold"/>
+                            <TextBox x:Name="TxtAssistantTokens" Height="40" Background="#F3F4F6" IsReadOnly="True" TextWrapping="Wrap" BorderBrush="#D1D5DB" Foreground="#374151" Padding="5"/>
+
+                            <TextBlock Text="Проект постановления (Резолютивная часть):" Margin="0,10,0,2" Foreground="#4B5563" FontSize="12" FontWeight="SemiBold"/>
+                            <TextBox x:Name="TxtAssistantResolution" IsReadOnly="True" Height="240" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" BorderBrush="#D1D5DB" Padding="5" Background="#F3F4F6"/>
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
